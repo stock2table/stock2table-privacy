@@ -1,0 +1,1 @@
+# stock2table-privacy
